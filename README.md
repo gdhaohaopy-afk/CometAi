@@ -74,12 +74,15 @@ Chat文件则是推力交互部分
 
 项目中可能会有些许bug存在，可以在抖音找我（前面说过我叫腾云程序员）
 
-目前项目稳定支持的数据类型为float32，默认数据类型
+目前项目稳定支持的数据类型为float32，默认数据类型:
    DATA_TYPE: DTypeLike = md.bfloat16
-    HIGH_DATA_TYPE: DTypeLike = cp.float16
-为混合进度训练DATA_TYPE为主数据类型，可选择
+   HIGH_DATA_TYPE: DTypeLike = cp.float16
+   
+为混合进度训练DATA_TYPE为主数据类型，可选择:
    DATA_TYPE: DTypeLike = md.float32
-    HIGH_DATA_TYPE: DTypeLike = cp.float32
+   HIGH_DATA_TYPE: DTypeLike = cp.float32
+
+不过混合精度可能会导致loss下降缓慢
 
 默认参数下本项目在1060 5GB下只会占用最多3.8GB的空间，
 参数量在1.45亿左右
